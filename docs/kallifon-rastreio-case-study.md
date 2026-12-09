@@ -36,7 +36,9 @@ The central engineering challenge was making external tracking information usabl
 
 The tracking integration and automated notification workflows were deployed to production.
 
-Production notification volumes, delivery rates and operational time savings are not presented as verified metrics.
+As of 9 December 2026, the production panel showed **1,150 email notifications sent**, covering delivery updates and electronic invoices (NF-e).
+
+Delivery rates and operational time savings have not been measured.
 
 ## Confidentiality
 

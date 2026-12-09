@@ -12,7 +12,7 @@
 
 **My contribution:** Developed and implemented an automated process for sending NF-e documents by email, establishing a more consistent customer communication workflow.
 
-**Outcome:** The automation was completed, introducing a process that previously required a different approach. Delivery volumes and customer receipt rates are not presented as verified metrics.
+**Outcome:** The workflow runs in production. As of 9 December 2026, **1,150 email notifications had been sent**, counting delivery updates and NF-e emails together; the NF-e share is not reported separately. Customer receipt rates have not been measured.
 
 ## 2. ERP Order Processing — TOTVS & ViaShop
 

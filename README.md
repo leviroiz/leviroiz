@@ -19,8 +19,8 @@ Currently working as an IT Assistant at Kallifon.
 ## Professional Work
 
 - **SEEK · Warehouse Inventory and Storage Locations.** I designed, built, and deployed a full-stack system for finding products and verifying stock by storage location, using React, TypeScript, Django, and PostgreSQL. [SEEK case study](docs/seek-case-study.md) · [Interactive demo](https://leviroiz.dev/seek)
-- **Kallifon Carreira · Recruitment.** I built the frontend for job listings, signed-in applications, and HR screening using React, Next.js, and TypeScript. In production. [Portfolio case study in Portuguese](https://leviroiz.dev/faixa05)
-- **Kallifon Rastreio · Logistics and Notifications.** I built the J&T Express integration and email workflow with a persistent queue, deduplication, and retries. In production. [Engineering case study](docs/kallifon-rastreio-case-study.md) · [Portfolio case study in Portuguese](https://leviroiz.dev/faixa06)
+- **Kallifon Carreira · Recruitment.** I built the frontend for job listings, signed-in applications, and HR screening using React, Next.js, and TypeScript. In production. [Portfolio case study](https://leviroiz.dev/en/kallifon-carreira)
+- **Kallifon Rastreio · Logistics and Notifications.** I built the J&T Express integration and email workflow with a persistent queue, deduplication, and retries. In production. [Engineering case study](docs/kallifon-rastreio-case-study.md) · [Portfolio case study](https://leviroiz.dev/en/rastreio)
 - **E-commerce and ERP Automation.** I built a production pricing calculator for comparing discount scenarios, plus automations for Brazilian electronic invoice (NF-e) delivery, controlled ERP order processing, and product image matching and bulk uploads. [Automation case studies](docs/business-automation-case-studies.md)
 
 > Company systems are private. Technical case studies describe professional contributions without exposing proprietary source code or operational data.
@@ -29,8 +29,8 @@ Currently working as an IT Assistant at Kallifon.
 <summary>Trabalho profissional em português</summary>
 
 - **SEEK · Estoque e endereçamento.** Idealizei, desenvolvi e implantei um sistema full-stack para localização de produtos e conferência de estoque por endereço, com React, TypeScript, Django e PostgreSQL. [Estudo de caso do SEEK](docs/seek-case-study.md) · [Demonstração interativa](https://leviroiz.dev/seek)
-- **Kallifon Carreira · Recrutamento.** Desenvolvi o frontend de vagas, candidatura autenticada e triagem de RH em React, Next.js e TypeScript. Em produção. [Faixa 05](https://leviroiz.dev/faixa05)
-- **Kallifon Rastreio · Logística e notificações.** Desenvolvi a integração J&T Express e o fluxo de e-mails com fila persistente, deduplicação e retentativas. Em produção. [Estudo técnico](docs/kallifon-rastreio-case-study.md) · [Faixa 06](https://leviroiz.dev/faixa06)
+- **Kallifon Carreira · Recrutamento.** Desenvolvi o frontend de vagas, candidatura autenticada e triagem de RH em React, Next.js e TypeScript. Em produção. [Estudo de caso no portfólio](https://leviroiz.dev/kallifon-carreira)
+- **Kallifon Rastreio · Logística e notificações.** Desenvolvi a integração J&T Express e o fluxo de e-mails com fila persistente, deduplicação e retentativas. Em produção. [Estudo técnico](docs/kallifon-rastreio-case-study.md) · [Estudo de caso no portfólio](https://leviroiz.dev/rastreio)
 - **Automação de e-commerce e ERP.** Desenvolvi uma calculadora comercial de descontos em produção e automações para envio de NF-e, tratamento controlado de pedidos no ERP e associação e envio em lote de imagens de produtos. [Casos de automação](docs/business-automation-case-studies.md)
 
 </details>

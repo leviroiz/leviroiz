@@ -36,7 +36,7 @@ The central engineering challenge was making external tracking information usabl
 
 The tracking integration and automated notification workflows were deployed to production.
 
-As of 9 December 2026, the production panel showed **1,150 email notifications sent**, covering delivery updates and electronic invoices (NF-e).
+As of 10 December 2026, the production panel showed **1,181 email notifications sent**, covering delivery updates and electronic invoices (NF-e).
 
 Delivery rates and operational time savings have not been measured.
 
@@ -46,4 +46,4 @@ This case study describes a private company system at a high level. It does not 
 
 ---
 
-**Levi Roiz** · [Portfolio](https://leviroiz.dev) · [GitHub](https://github.com/leviroiz) · [LinkedIn](https://www.linkedin.com/in/leviroiz/)
+**Levi Roiz** · [Portfolio](https://leviroiz.dev/en/rastreio) · [GitHub](https://github.com/leviroiz) · [LinkedIn](https://www.linkedin.com/in/leviroiz/)

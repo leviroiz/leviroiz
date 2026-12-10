@@ -12,7 +12,7 @@
 
 **My contribution:** Developed and implemented an automated process for sending NF-e documents by email, establishing a more consistent customer communication workflow.
 
-**Outcome:** The workflow runs in production. As of 9 December 2026, **1,150 email notifications had been sent**, counting delivery updates and NF-e emails together; the NF-e share is not reported separately. Customer receipt rates have not been measured.
+**Outcome:** The workflow runs in production. As of 10 December 2026, **1,181 email notifications had been sent**, counting delivery updates and NF-e emails together; the NF-e share is not reported separately. Customer receipt rates have not been measured.
 
 ## 2. ERP Order Processing — TOTVS & ViaShop
 
@@ -48,4 +48,4 @@ These are high-level descriptions of private company workflows, shared with mana
 
 ---
 
-**Levi Roiz** · [GitHub](https://github.com/leviroiz) · [LinkedIn](https://www.linkedin.com/in/leviroiz/)
+**Levi Roiz** · [Portfolio](https://leviroiz.dev/en/) · [GitHub](https://github.com/leviroiz) · [LinkedIn](https://www.linkedin.com/in/leviroiz/)

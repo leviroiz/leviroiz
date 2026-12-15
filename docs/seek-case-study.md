@@ -45,13 +45,15 @@ Operational teams provided requirements and feedback; I was responsible for the 
 
 SEEK was deployed for internal operational use.
 
+Between October 21 and November 26, 2026, the warehouse team used SEEK to check 455 of the 457 storage locations across 9 shelving units and record 3,704 product variants (reference, color and size) at their locations, according to a count from the production database on December 15, 2026.
+
 Warehouse employees reported better organization, easier product location and greater autonomy when helping with inventory activities.
 
-These outcomes reflect qualitative feedback. Quantitative time savings and financial impact have not been formally measured.
+The employee feedback above is qualitative. Time savings and financial impact have not been measured.
 
 ## Confidentiality
 
-SEEK is proprietary company software. This case study is shared with management permission and does not disclose source code, production data, credentials, private endpoints or internal warehouse layouts.
+SEEK is proprietary company software. This case study is shared with management permission and does not disclose source code, production records (products, orders or customers), credentials, private endpoints or internal warehouse layouts. The usage figures above are aggregate counts, published with management approval.
 
 ---
 
